@@ -11,8 +11,8 @@ This module can be used to deploy the following:
 * Resource group 1 with name as defined in the variable rg_name
 * Resource group 1 includes virtual network, subnets (private & public), network security group for subnets, databricks access connector and databricks workspace ( also binds it to a metastore).
 * Also deploys network connectivity configuration (NCC) for workspace
-* Resource group 2 with name as defind in the variable data_storage_account_rg
-* Resource group 2 includes data storage account includes a container with networks rules to allow conncection only from workspace virtual network public subnets and serverless NCC subnets and associated user identity + databricks access connector.
+* Resource group 2 with name as defined in the variable data_storage_account_rg
+* Resource group 2 includes a data storage account that includes a container with network rules to allow connection only from workspace virtual network public subnets and serverless NCC subnets and associated user identity + databricks access connector.
 * Also creates storage credentials , external location and catalog using the storage container in the metastore.
 * Tags, including `Owner`, which is taken from `az account show --query user`
 

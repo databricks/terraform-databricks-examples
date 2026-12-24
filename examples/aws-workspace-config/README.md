@@ -1,7 +1,7 @@
 AWS Databricks workspace management using Terraform
 =========================
 
-This template shows how to use terraform to manage workspace configurations and objects (like clusters, policies etc). We attempt to balance between configuration code complexity and flexibility. The goal is to provide a simple way to manage workspace configurations and objects, while allowing for maximum customization and governance. We assume you have already deployed workspace, if not, you can refer to the parallel folder `aws_databricks_modular_privatelink`. 
+This template shows how to use terraform to manage workspace configurations and objects (like clusters, policies etc). We attempt to balance between configuration code complexity and flexibility. The goal is to provide a simple way to manage workspace configurations and objects, while allowing for maximum customization and governance. We assume you have already deployed a workspace, if not, you can refer to the parallel folder `aws-databricks-modular-privatelink`. 
 
 
 Specifically, you can find examples here for:
@@ -20,7 +20,7 @@ When you spin up resources/modules, you need to explicitly pass in the provider 
 
 In this example, we show how to patch multiple workspaces using multiple json files as input; the json file contains block lists and allow lists for each workspace and we use the exact json files generated in workspace deployment template inside this repo, see this [[link](https://github.com/databricks/terraform-databricks-examples/tree/main/examples/aws-databricks-modular-privatelink#ip-access-list)] for more details.
 
-Assume you have deployed 2 workspaces using the `aws-databricks-modular-privatelink` template, you will find 2 generated json file under `../aws_databricks_modular_privatelink/artifacts/`, and you want to patch the IP access list for both workspaces. You can refer to `main.tf` and continue to add/remove the module instances you want. For each workspace, we recommend you using a dedicated block for configuration, like the one below:
+Assume you have deployed 2 workspaces using the `aws-databricks-modular-privatelink` template, you will find 2 generated json files under `../aws-databricks-modular-privatelink/artifacts/`, and you want to patch the IP access list for both workspaces. You can refer to `main.tf` and continue to add/remove the module instances you want. For each workspace, we recommend using a dedicated block for configuration, like the one below:
 
 ```hcl
 module "ip_access_list_workspace_1" {
@@ -59,7 +59,7 @@ By defining in the cluster policy json like below, you can enforce default tags 
 
 ![alt text](https://raw.githubusercontent.com/databricks/terraform-databricks-examples/main/examples/aws-workspace-config/images/custom-tags.png?raw=true)
 
-Ordinary (non-admin) users, by default will not be able to create unrestricted clusters; if allowed to create clusters, they will only be able to use the policies assigned to them to spin up clusters, thus you can have strict control over the cluster configurations among different groups. See below for and example of ordinary user created via terraform.
+Ordinary (non-admin) users, by default will not be able to create unrestricted clusters; if allowed to create clusters, they will only be able to use the policies assigned to them to spin up clusters, thus you can have strict control over the cluster configurations among different groups. See below for an example of an ordinary user created via terraform.
 
 The process will be: provision ordinary users -> assign users to groups -> assign groups to have permissions to use specific policies only -> the groups can only create clusters using assigned policies.
 

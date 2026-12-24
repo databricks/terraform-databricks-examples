@@ -19,7 +19,7 @@ Resources to be created:
 ## How to use
 
 > **Note**  
-> You can customize this module by adding, deleting or updating the Azure resources to adapt the module to your requirements.
+> You can customize this module by adding, deleting or updating the AWS resources to adapt the module to your requirements.
 > A deployment example using this module can be found in [examples/aws-workspace-basic](../../examples/aws-workspace-basic)
 
 1. Reference this module using one of the different [module source types](https://developer.hashicorp.com/terraform/language/modules/sources)
