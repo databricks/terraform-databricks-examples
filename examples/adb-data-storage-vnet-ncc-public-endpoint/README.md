@@ -6,8 +6,8 @@ Include:
 1. Resource group 1 with name as defined in the variable rg_name
 2. Resource group 1 includes virtual network, subnets (private & public), network security group for subnets, databricks access connector and databricks workspace ( also binds it to a metastore).
 3. Also deploys network connectivity configuration (NCC) for workspace
-4. Resource group 2 with name as defind in the variable data_storage_account_rg
-5. Resource group 2 includes data storage account includes a container with networks rules to allow conncection only from workspace virtual network public subnets and serverless NCC subnets and associated user identity + databricks access connector.
+4. Resource group 2 with name as defined in the variable data_storage_account_rg
+5. Resource group 2 includes a data storage account that includes a container with network rules to allow connection only from workspace virtual network public subnets and serverless NCC subnets and associated user identity + databricks access connector.
 6. Also creates storage credentials , external location and catalog using the storage container in the metastore.
 7. Tags, including `Owner`, which is taken from `az account show --query user`
 

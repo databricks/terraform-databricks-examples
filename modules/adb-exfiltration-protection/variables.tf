@@ -1,11 +1,11 @@
 variable "hubcidr" {
-  description = "IP range for creaiton of the Spoke VNet"
+  description = "IP range for creation of the Hub VNet"
   type        = string
   default     = "10.178.0.0/20"
 }
 
 variable "spokecidr" {
-  description = "IP range for creaiton of the Hub VNet"
+  description = "IP range for creation of the Spoke VNet"
   type        = string
   default     = "10.179.0.0/20"
 }
@@ -63,7 +63,7 @@ variable "workspace_prefix" {
 
 variable "firewallfqdn" {
   type        = list(string)
-  description = "List of domains names to put into application rules for handling of HTTPS traffic (Databricks storage accounts, etc.)"
+  description = "List of domain names to put into application rules for handling of HTTPS traffic (Databricks storage accounts, etc.)"
 }
 
 variable "tags" {

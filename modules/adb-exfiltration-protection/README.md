@@ -90,16 +90,16 @@ No modules.
 | <a name="input_create_resource_group"></a> [create\_resource\_group](#input\_create\_resource\_group) | Set to true to create a new Azure Resource Group. Set to false to use an existing Resource Group specified in existing\_resource\_group\_name | `bool` | n/a | yes |
 | <a name="input_eventhubs"></a> [eventhubs](#input\_eventhubs) | List of FQDNs for Azure Databricks EventHubs traffic | `list(string)` | n/a | yes |
 | <a name="input_existing_resource_group_name"></a> [existing\_resource\_group\_name](#input\_existing\_resource\_group\_name) | Specify the name of an existing Resource Group only if you do not want Terraform to create a new one | `string` | n/a | yes |
-| <a name="input_firewallfqdn"></a> [firewallfqdn](#input\_firewallfqdn) | List of domains names to put into application rules for handling of HTTPS traffic (Databricks storage accounts, etc.) | `list(string)` | n/a | yes |
+| <a name="input_firewallfqdn"></a> [firewallfqdn](#input\_firewallfqdn) | List of domain names to put into application rules for handling of HTTPS traffic (Databricks storage accounts, etc.) | `list(string)` | n/a | yes |
 | <a name="input_metastore"></a> [metastore](#input\_metastore) | List of FQDNs for Azure Databricks Metastore databases | `list(string)` | n/a | yes |
 | <a name="input_rglocation"></a> [rglocation](#input\_rglocation) | Location of resource group | `string` | n/a | yes |
 | <a name="input_scc_relay"></a> [scc\_relay](#input\_scc\_relay) | List of FQDNs for Azure Databricks Secure Cluster Connectivity relay | `list(string)` | n/a | yes |
 | <a name="input_webapp_ips"></a> [webapp\_ips](#input\_webapp\_ips) | List of IP ranges for Azure Databricks Webapp | `list(string)` | n/a | yes |
 | <a name="input_bypass_scc_relay"></a> [bypass\_scc\_relay](#input\_bypass\_scc\_relay) | If we should bypass firewall for Secure Cluster Connectivity traffic or not | `bool` | `true` | no |
 | <a name="input_dbfs_prefix"></a> [dbfs\_prefix](#input\_dbfs\_prefix) | Prefix for DBFS storage account name | `string` | `"dbfs"` | no |
-| <a name="input_hubcidr"></a> [hubcidr](#input\_hubcidr) | IP range for creaiton of the Spoke VNet | `string` | `"10.178.0.0/20"` | no |
+| <a name="input_hubcidr"></a> [hubcidr](#input\_hubcidr) | IP range for creation of the Hub VNet | `string` | `"10.178.0.0/20"` | no |
 | <a name="input_private_subnet_endpoints"></a> [private\_subnet\_endpoints](#input\_private\_subnet\_endpoints) | n/a | `list` | `[]` | no |
-| <a name="input_spokecidr"></a> [spokecidr](#input\_spokecidr) | IP range for creaiton of the Hub VNet | `string` | `"10.179.0.0/20"` | no |
+| <a name="input_spokecidr"></a> [spokecidr](#input\_spokecidr) | IP range for creation of the Spoke VNet | `string` | `"10.179.0.0/20"` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | Additional tags to add to created resources | `map(string)` | `{}` | no |
 | <a name="input_workspace_prefix"></a> [workspace\_prefix](#input\_workspace\_prefix) | Prefix for workspace name | `string` | `"adb"` | no |
 
